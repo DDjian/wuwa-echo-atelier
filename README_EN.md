@@ -100,7 +100,7 @@ Before contributing, remove account identifiers, personal paths, private informa
 
 ## Credits
 
-Thanks to [Loping151/XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID), [IceHe/wuwa-score](https://github.com/IceHe/wuwa-score), [tyql688/ScoreEcho](https://github.com/tyql688/ScoreEcho), [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves), PaddleOCR, OnnxOCR, and Resource Han Rounded.
+Thanks to [Loping151/XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID), [Loping151/ScoreEcho](https://github.com/Loping151/ScoreEcho), [tyql688](https://github.com/tyql688) (original author of WutheringWavesUID), [IceHe/wuwa-score](https://github.com/IceHe/wuwa-score), [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves), PaddleOCR, OnnxOCR, and Resource Han Rounded.
 
 ## License
 

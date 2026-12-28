@@ -2,7 +2,7 @@
 
 Echo Atelier source code is distributed under GPL-3.0. Third-party works retain their own licenses and copyrights.
 
-- Scoring references: [XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID), [wuwa-score](https://github.com/IceHe/wuwa-score), [ScoreEcho](https://github.com/tyql688/ScoreEcho). Thanks to [ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) for screen recognition references.
+- Scoring references: [XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID), [ScoreEcho](https://github.com/Loping151/ScoreEcho), [tyql688](https://github.com/tyql688) (WutheringWavesUID), [wuwa-score](https://github.com/IceHe/wuwa-score). Thanks to [ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) for screen recognition references.
 - The rule generator transforms character, Echo, Sonata and scoring metadata from [XutheringWavesUID Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources) into normalized rules with curated builds. No license to the original game assets is implied. Wuthering Waves, its artwork, names and game content belong to their respective owners. This project is independent of Kuro Games.
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) and [OnnxOCR](https://github.com/jingsongliujing/OnnxOCR): unmodified PP-OCRv6 small ONNX models, dictionary and configuration from `onnxocr-ppocrv6` 0.0.1. See `LICENSE-OCR.txt` for the Apache 2.0 license distributed with the package.
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime) 1.23.2: the Windows archive includes `models/LICENSE` and `models/ThirdPartyNotices.txt` from the runtime package.

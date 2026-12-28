@@ -98,7 +98,7 @@ python package.py --bundle
 
 ## 鸣谢
 
-感谢 [Loping151/XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID)、[IceHe/wuwa-score](https://github.com/IceHe/wuwa-score)、[tyql688/ScoreEcho](https://github.com/tyql688/ScoreEcho)、[ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)、PaddleOCR、OnnxOCR 与 Resource Han Rounded。
+感谢 [Loping151/XutheringWavesUID](https://github.com/Loping151/XutheringWavesUID)、[Loping151/ScoreEcho](https://github.com/Loping151/ScoreEcho)、[tyql688](https://github.com/tyql688)（WutheringWavesUID 原作者）、[IceHe/wuwa-score](https://github.com/IceHe/wuwa-score)、[ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)、PaddleOCR、OnnxOCR 与 Resource Han Rounded。
 
 ## 许可
 
