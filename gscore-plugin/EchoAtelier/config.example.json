@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "require_verified_login": true,
+  "max_devices": 3,
+  "token_rpm": 180,
+  "source_rpm": 600,
+  "concurrency": 4,
+  "static_uid": "",
+  "static_hash": ""
+}

@@ -1,0 +1,11 @@
+[package]
+name="vision"
+version="0.1.0"
+edition="2021"
+[dependencies]
+echo-core={path="../core"}
+ort={version="=2.0.0-rc.11",default-features=false,features=["std","load-dynamic"]}
+anyhow="1"
+image={version="0.25",default-features=false}
+[dev-dependencies]
+image={version="0.25",default-features=false,features=["png"]}

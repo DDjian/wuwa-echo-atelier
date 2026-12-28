@@ -1,0 +1,476 @@
+{
+  "1513": {
+    "major": 4,
+    "group": "4.0",
+    "releasedOn": "2027-01-14",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1213": {
+    "major": 4,
+    "group": "4.0",
+    "releasedOn": "2026-12-22",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1512": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-11-12",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1312": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-10-22",
+    "energyRecommendedBp": 10750,
+    "energyRules": []
+  },
+  "1311": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-09-30",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1212": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-09-10",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1413": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-08-20",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1310": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1309": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1110": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-07-30",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1610": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-07-10",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1109": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-06-13",
+    "energyRecommendedBp": 10000,
+    "energyRules": []
+  },
+  "1511": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-06-08",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1308": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-06-08",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1211": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-05-21",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1108": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-04-30",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1412": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-03-19",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1510": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-02-26",
+    "energyRecommendedBp": 12250,
+    "energyRules": []
+  },
+  "1210": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-02-05",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1209": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2026-01-15",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1509": {
+    "major": 3,
+    "group": "3.0",
+    "releasedOn": "2025-12-25",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1307": {
+    "major": 2,
+    "group": "4星",
+    "releasedOn": "2025-12-11",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1508": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-11-20",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1411": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-10-30",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1208": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-10-09",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1410": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-09-17",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1306": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-08-28",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1608": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-07-24",
+    "energyRecommendedBp": 10000,
+    "energyRules": []
+  },
+  "1207": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-07-03",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1409": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-06-12",
+    "energyRecommendedBp": 11000,
+    "energyRules": []
+  },
+  "1407": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-05-22",
+    "energyRecommendedBp": 11000,
+    "energyRules": []
+  },
+  "1507": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-04-29",
+    "energyRecommendedBp": 12000,
+    "energyRules": [
+      {
+        "chainMin": 6,
+        "bp": 10500
+      }
+    ]
+  },
+  "1408": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1406": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1607": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-03-27",
+    "energyRecommendedBp": 13000,
+    "energyRules": []
+  },
+  "1206": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-03-06",
+    "energyRecommendedBp": 25000,
+    "energyRules": []
+  },
+  "1506": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-02-13",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1606": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-01-23",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1107": {
+    "major": 2,
+    "group": "2.0",
+    "releasedOn": "2025-01-02",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1504": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": "2024-12-12",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1603": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-11-14",
+    "energyRecommendedBp": 11000,
+    "energyRules": []
+  },
+  "1106": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": "2024-10-24",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1505": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-09-29",
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1305": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-09-07",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1105": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-08-15",
+    "energyRecommendedBp": 12500,
+    "energyRules": []
+  },
+  "1205": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-07-22",
+    "energyRecommendedBp": 11500,
+    "energyRules": []
+  },
+  "1304": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-06-28",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1302": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-06-06",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1404": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": "2024-05-23",
+    "energyRecommendedBp": 12000,
+    "energyRules": []
+  },
+  "1605": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1604": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1602": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1601": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1503": {
+    "major": 1,
+    "group": "常驻",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1502": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1501": {
+    "major": 1,
+    "group": "1.0",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1405": {
+    "major": 1,
+    "group": "常驻",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1403": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1402": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1303": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1301": {
+    "major": 1,
+    "group": "常驻",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1204": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1203": {
+    "major": 1,
+    "group": "常驻",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1202": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1104": {
+    "major": 1,
+    "group": "常驻",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1103": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  },
+  "1102": {
+    "major": 1,
+    "group": "4星",
+    "releasedOn": null,
+    "energyRecommendedBp": null,
+    "energyRules": []
+  }
+}
