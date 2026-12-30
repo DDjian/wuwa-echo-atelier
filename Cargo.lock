@@ -699,7 +699,7 @@ checksum = "d0881ea181b1df73ff77ffaaf9c7544ecc11e82fba9b5f27b262a3c73a332555"
 
 [[package]]
 name = "echo-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "ring",
@@ -3580,7 +3580,7 @@ checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 
 [[package]]
 name = "vision"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "echo-core",
@@ -4306,7 +4306,7 @@ dependencies = [
 
 [[package]]
 name = "wuwa-echo-v2"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "echo-core",

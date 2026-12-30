@@ -1,5 +1,6 @@
 """Build-time only: verify pinned wheels and extract private CPU runtime and model files."""
 
+import json
 import hashlib, pathlib, urllib.request, zipfile, sys, concurrent.futures
 
 P = pathlib.Path
@@ -55,7 +56,8 @@ with concurrent.futures.ThreadPoolExecutor(3) as pool:
     list(pool.map(fetch, wheels if "--linux" in sys.argv else wheels[:2]))
 if "--bundle" in sys.argv:
     P("release").mkdir(exist_ok=True)
-    root = "EchoAtelier-v0.1"
+    version = json.loads(P("package.json").read_text(encoding="utf-8"))["version"]
+    root = f"EchoAtelier-v{version}"
     archive = P("release") / f"{root}-windows-x64.zip"
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
         for file in ["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSE-OCR.txt"]:

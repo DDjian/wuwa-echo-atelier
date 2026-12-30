@@ -46,8 +46,8 @@ The offline core does not require a login or a plugin connection. The optional p
 
 ## Download and first launch
 
-1. Download `EchoAtelier-v0.1-windows-x64.zip` from [Releases](https://github.com/DDjian/wuwa-echo-atelier/releases/latest).
-2. Extract the entire `EchoAtelier-v0.1/` folder and keep its models and runtime dependencies together.
+1. Download `EchoAtelier-v0.1.1-windows-x64.zip` from [Releases](https://github.com/DDjian/wuwa-echo-atelier/releases/latest).
+2. Extract the entire `EchoAtelier-v0.1.1/` folder and keep its models and runtime dependencies together.
 3. Double-click `EchoAtelier.exe`, then open Wuthering Waves. The client minimizes itself on launch when the game is already in the foreground.
 
 Windows 10/11 x64 and Microsoft Edge WebView2 Runtime are required.
@@ -55,7 +55,7 @@ Windows 10/11 x64 and Microsoft Edge WebView2 Runtime are required.
 ## Using Echo Atelier
 
 - **Offline core:** Open **Characters** or **Sets** to browse builds and set effects. Use **Manual verification** to adjust the character, set, COST, main stats, and substats and inspect the result.
-- **Live recognition:** Turn on **Live recognition** and return to the game. Only a foreground, non-minimized Wuthering Waves window is processed. The overlay hides automatically after leaving the equipped-Echo or enhancement view.
+- **Live recognition:** Turn on **Live recognition** and return to the game. Only a foreground, non-minimized Wuthering Waves window is processed. The overlay hides automatically after leaving the equipped-Echo or enhancement view. Moving artwork beside locked substats is ignored. If the Echo is recognized but its set is ambiguous, use the shortcut to select a character or open the equipped Echo details first.
 - **Quick picker:** The default shortcut is `Alt+E`, and it is active only while Wuthering Waves or Echo Atelier is in the foreground. Use the arrow keys to move, `Enter` to choose and lock a character, and `Esc` to cancel. You can record another shortcut in **Settings and updates**.
 - **Optional panel sync:** Install and enable the [gscore plugin](gscore-plugin/EchoAtelier/README.md), then complete group pairing from **Panel sync**. See the [plugin guide](gscore-plugin/EchoAtelier/README.md) for setup and usage.
 

@@ -302,7 +302,7 @@ function App() {
   return (
     <>
       <TitleBar />
-      <small className="app-version">v{version.replace(/\.0$/, "")}</small>
+      <small className="app-version">v{version}</small>
       {c && key ? (
         <Desk c={c} reload={load} hotkey={key} accept={accept} />
       ) : (

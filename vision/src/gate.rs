@@ -81,9 +81,27 @@ impl Signal {
                 // Wings move behind detail labels. Use the five right-aligned
                 // rolls plus the header and main stat to detect a new card.
                 if training {
-                    band(60, y - 10, 117, 20);
+                    // Locked labels are grey. Their empty value column contains
+                    // only animated scenery, never evidence of a card change.
+                    let active = band(60, y - 10, 117, 20) > 42;
+                    // A wing can also pass behind an unlocked value. Digits do
+                    // not extend into the gutters between consecutive rows.
+                    let wing = [y - 17, y + 17].into_iter().any(|yy| {
+                        (380..480)
+                            .filter(|&xx| {
+                                let [r, g, b] = im
+                                    .get_pixel((xx as f32 * s) as u32, (yy as f32 * s) as u32)
+                                    .0;
+                                r > 180 && g > 170 && b > 105
+                            })
+                            .count()
+                            >= 12
+                    });
+                    // Keep an empty slot so later rows retain their positions.
+                    band(380, y - 10, if active && !wing { 100 } else { 0 }, 20);
+                } else {
+                    band(283, y - 10, 100, 20);
                 }
-                band(if training { 380 } else { 283 }, y - 10, 100, 20);
             }
             if !training {
                 band(58, 107, 139, 24);
@@ -99,6 +117,11 @@ impl Signal {
         }
         let mut changed = 0;
         for (a, b) in self.ink.iter().zip(&other.ink) {
+            // No comparison is possible through an occluded column. The gate
+            // requests a fresh read when a masked baseline becomes visible.
+            if a.is_empty() || b.is_empty() {
+                continue;
+            }
             let (mut lost, mut gained) = (0usize, 0usize);
             for (&x, &y) in a.iter().zip(b) {
                 lost += usize::from(x > y);
@@ -165,7 +188,14 @@ impl Gate {
             return Action::Wait;
         };
         self.missing = None;
-        if self.baseline.as_ref().is_some_and(|b| !b.changed(signal)) {
+        if self.baseline.as_ref().is_some_and(|b| {
+            !b.changed(signal)
+                && !b
+                    .ink
+                    .iter()
+                    .zip(&signal.ink)
+                    .any(|(old, new)| old.is_empty() && !new.is_empty())
+        }) {
             self.candidate = None;
             return Action::Stable;
         }

@@ -131,3 +131,76 @@ fn captured_detail() {
         old.name, old.level, old.cost
     );
 }
+
+#[test]
+fn training_wings_do_not_starve_reads_or_hide_real_changes() {
+    let now = Instant::now();
+    for s in [0.96, 1.28, 1.92] {
+        for unlocked in 0..=5 {
+            let frame = |wing: Option<u32>, changed: bool| {
+                let mut images = [DETAIL, TRAIN].map(|r| {
+                    let Region(_, _, w, h) = r.scale(s);
+                    RgbImage::new(w, h)
+                });
+                let mut paint = |x, y, w, h| {
+                    for yy in y..y + h {
+                        for xx in x..x + w {
+                            images[1].put_pixel(
+                                (xx as f32 * s) as u32,
+                                (yy as f32 * s) as u32,
+                                image::Rgb([232, 220, 180]),
+                            );
+                        }
+                    }
+                };
+                for (x, y) in [(25, 20), (22, 70), (55, 136), (360, 136), (390, 180)] {
+                    paint(x, y, 16, 12);
+                }
+                if changed && unlocked == 0 {
+                    paint(50, 70, 22, 14);
+                }
+                for j in 0..unlocked {
+                    let y = 234 + 45 * j;
+                    paint(60, y - 8, 45, 16);
+                    paint(if changed && j == 0 { 390 } else { 440 }, y - 8, 25, 16);
+                }
+                if let Some(x) = wing {
+                    // Sweep through an active row and through the locked tail.
+                    paint(x, 215, 32, 39);
+                    if unlocked < 5 {
+                        paint(x, 234 + 45 * unlocked - 9, 32, 18);
+                    }
+                }
+                let signal = Signal::detect(&images, s).unwrap();
+                assert!(signal.training);
+                signal
+            };
+            let mut gate = Gate::default();
+            let clear = frame(None, false);
+            let a = frame(Some(381), false);
+            let b = frame(Some(437), false);
+            assert_eq!(gate.observe(Some(&a), now), Action::Wait);
+            assert_eq!(gate.observe(Some(&b), now), Action::Read);
+            assert!(!b.changed(&a));
+            assert_eq!(gate.observe(Some(&a), now), Action::Stable);
+            if unlocked > 0 {
+                // Recover a numeric signature that was hidden on the first read.
+                for expected in [Action::Wait, Action::Wait, Action::Read] {
+                    assert_eq!(gate.observe(Some(&clear), now), expected);
+                }
+            }
+            assert_eq!(gate.observe(Some(&clear), now), Action::Stable);
+            assert_eq!(gate.observe(Some(&b), now), Action::Stable);
+            let next = frame(None, true);
+            assert!(clear.changed(&next));
+            for expected in [Action::Wait, Action::Wait, Action::Read] {
+                assert_eq!(gate.observe(Some(&next), now), expected);
+            }
+            assert_eq!(gate.observe(None, now), Action::Wait);
+            assert_eq!(
+                gate.observe(None, now + Duration::from_millis(180)),
+                Action::Hide
+            );
+        }
+    }
+}

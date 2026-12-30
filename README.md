@@ -44,8 +44,8 @@
 
 ## 下载与开始使用
 
-1. 前往 [Releases](https://github.com/DDjian/wuwa-echo-atelier/releases/latest) 下载 `EchoAtelier-v0.1-windows-x64.zip`。
-2. 解压整个 `EchoAtelier-v0.1/` 文件夹，保留其中的模型和依赖文件。
+1. 前往 [Releases](https://github.com/DDjian/wuwa-echo-atelier/releases/latest) 下载 `EchoAtelier-v0.1.1-windows-x64.zip`。
+2. 解压整个 `EchoAtelier-v0.1.1/` 文件夹，保留其中的模型和依赖文件。
 3. 双击 `EchoAtelier.exe`，然后进入《鸣潮》。如果启动客户端时游戏正在前台，客户端会自动最小化。
 
 运行环境为 Windows 10/11 x64，并需要 Microsoft Edge WebView2 Runtime。
@@ -53,7 +53,7 @@
 ## 使用方式
 
 - **离线核心**：打开“角色”或“套装”浏览建议与效果；“手工验算”可自由调整角色、套装、COST、主副属性并查看评分。
-- **实时识别**：打开“实时识别”，切回游戏。客户端只处理前台、未最小化的《鸣潮》画面，离开装配或强化页面后浮层会自动隐藏。
+- **实时识别**：打开“实时识别”，切回游戏。客户端只处理前台、未最小化的《鸣潮》画面，离开装配或强化页面后浮层会自动隐藏。强化页会忽略未解锁词条旁的移动背景。若已识别声骸但无法确定套装，请用快捷键选择评分角色，或先打开该声骸的装配详情。
 - **快速选角**：默认快捷键为 `Alt+E`，仅在《鸣潮》或声骸工坊位于前台时可用。用方向键移动、`Enter` 选择并锁定、`Esc` 取消。快捷键可在“设置与更新”中重新录制。
 - **可选面板同步**：安装并启用 [gscore 小维插件](gscore-plugin/EchoAtelier/README.md)，在客户端“面板同步”中完成群聊配对。接入步骤与注意事项见[插件指南](gscore-plugin/EchoAtelier/README.md)。
 

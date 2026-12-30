@@ -374,15 +374,17 @@ unsafe fn session(
         let Some((mut item, source)) =
             context.resolve_with_panel(card.clone(), &d.rules, &d.patch, d.live.locked, panel_hint)
         else {
-            if d.live.status == echo_core::layout::PENDING
-                && d.settings.visible
-                && d.settings.enhance == training
-            {
+            let hint = if training {
+                format!("已识别 {} +{} · 请选择角色", card.name, card.level)
+            } else {
+                echo_core::layout::PENDING.into()
+            };
+            if d.live.status == hint && d.settings.visible && d.settings.enhance == training {
                 continue;
             }
             shown = None;
-            d.clear(echo_core::layout::PENDING);
-            d.live.footer = echo_core::layout::PENDING.into();
+            d.clear(&hint);
+            d.live.footer = hint;
             d.settings.enhance = training;
             d.settings.visible = true;
             d.view = Some(View::Uncertain {
